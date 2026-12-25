@@ -14,3 +14,6 @@ Wazuh solo estaba recogiendo logs básicos del sistema, pero **no** los del fire
 
 ### Próximo paso
 Activar el registro del firewall (`sudo ufw logging on`) y comprobar que Wazuh lee ese log para repetir la prueba en el siguiente caso.
+### Evidencias
+![Escaneo Nmap en Kali](Captura%20de%20pantalla%202026-12-21%20215009.png)
+![Wazuh sin alertas](Captura de pantalla (1408).png)
