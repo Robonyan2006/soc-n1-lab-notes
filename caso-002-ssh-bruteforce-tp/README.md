@@ -22,3 +22,5 @@ A diferencia del `SOC-001` (escaneo Nmap sin logs de firewall), Wazuh sí lee po
 * Restringir el acceso al puerto 22 a IPs autorizadas o VPN.
 
 ### Evidencias
+![Intentos SSH fallidos desde Kali](Captura%20de%20pantalla%202026-12-26%20152320.png)
+![Alertas de fuerza bruta en Wazuh](Captura%20de%20pantalla%202026-12-26%20161907.png)
